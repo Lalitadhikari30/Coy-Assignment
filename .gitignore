@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# SQLite database files
+data/*.db
+data/*.db-wal
+data/*.db-shm
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Design references, Stitch exports, and screenshots (kept local)
+/design
+design/
+stitch_*/
+**/stitch_*/
+image_*.png
+image_*.png/
+screen.png
+screenshots/
+*.screenshot.png
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# design exports and screenshots
+/design/
+/stitch_coy_dating_discovery_feature/
+/discover/
+/home/
+/it_s_a_match/
+/matches/
+/no_profiles_left/
+/swipe_feedback/
+/image_*
+/coy_design_system.md

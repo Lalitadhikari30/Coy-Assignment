@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-hot-pink: #FF3D7F;
+  --color-blush-pink: #FFE4EE;
+  --color-lavender: #E8DDFB;
+  --color-lavender-soft: #F4F1FA;
+  --color-sun-yellow: #FFE85C;
+  --color-ink: #141418;
+  --color-muted: #5F5E63;
+  --color-surface: #FFFFFF;
+  --color-surface-low: #F8F7FB;
+  --color-surface-container: #F3EFF5;
+  --color-outline-variant: #E4E1E7;
+  --color-error: #DE3730;
+  --color-success: #16A34A;
+
+  --font-display: "Nunito", sans-serif;
+  --font-body: "Commissioner", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #F8F7FB;
+  color: #141418;
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+/* Tactile neo-pop offset shadows from coy_design_system.md */
+.shadow-pop-card {
+  box-shadow: 3px 4px 0px #141418;
+}
+
+.shadow-pop-btn {
+  box-shadow: 2px 3px 0px #141418;
+}
+
+.shadow-pop-pill {
+  box-shadow: 1px 2px 0px #141418;
+}
+
+.btn-press {
+  transition: transform 120ms ease-out, box-shadow 120ms ease-out, background-color 120ms ease-out;
+}
+
+.btn-press:hover:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 2px 0px #141418;
+}
+
+.btn-press:active:not(:disabled) {
+  transform: translate(2px, 3px);
+  box-shadow: 0px 0px 0px #141418;
+}

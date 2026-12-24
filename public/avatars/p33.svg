@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" width="400" height="420" role="img" aria-label="Sanya">
+  <rect width="400" height="420" fill="#FFE85C"/>
+  <circle cx="58" cy="92" r="22" fill="#FF3D7F" stroke="#141418" stroke-width="4"/>
+  <rect x="318" y="286" width="36" height="36" rx="9" fill="#FFFFFF" fill-opacity="0.7" stroke="#141418" stroke-width="4" transform="rotate(184 336 304)"/>
+  <circle cx="320" cy="160" r="9" fill="#141418" fill-opacity="0.14"/>
+  <circle cx="84" cy="236" r="13" fill="#FF3D7F" fill-opacity="0.55" stroke="#141418" stroke-width="3"/>
+
+  <!-- Shoulders & Outfit -->
+  <path d="M88 420 C94 316, 146 286, 200 286 C254 286, 306 316, 312 420 Z" fill="#FF3D7F" stroke="#141418" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M168 292 L200 326 L232 292" fill="none" stroke="#141418" stroke-width="4.5" stroke-linejoin="round" stroke-opacity="0.35"/>
+
+  <!-- Neck -->
+  <rect x="176" y="246" width="48" height="58" rx="18" fill="#DFAD86" stroke="#141418" stroke-width="5"/>
+
+  <!-- Hair back -->
+  <path d="M250 132 C292 128, 308 176, 294 242 C280 232, 272 204, 260 190 Z" fill="#1D1823" stroke="#141418" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Ears -->
+  <circle cx="138" cy="190" r="16" fill="#DFAD86" stroke="#141418" stroke-width="5"/>
+  <circle cx="262" cy="190" r="16" fill="#DFAD86" stroke="#141418" stroke-width="5"/>
+  <circle cx="134" cy="208" r="6" fill="#FFE85C" stroke="#141418" stroke-width="3"/><circle cx="266" cy="208" r="6" fill="#FFE85C" stroke="#141418" stroke-width="3"/>
+
+  <!-- Head -->
+  <rect x="140" y="122" width="120" height="134" rx="58" fill="#DFAD86" stroke="#141418" stroke-width="6"/>
+
+  <!-- Hair front -->
+  <path d="M136 176 C134 118, 266 118, 264 176 C246 150, 226 144, 200 146 C176 148, 154 154, 136 176 Z" fill="#1D1823" stroke="#141418" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Blush -->
+  <ellipse cx="164" cy="202" rx="11" ry="6" fill="#FF3D7F" fill-opacity="0.3"/>
+  <ellipse cx="236" cy="202" rx="11" ry="6" fill="#FF3D7F" fill-opacity="0.3"/>
+
+  <!-- Eyes & Brows -->
+  <path d="M164 174 Q175 168 186 174" fill="none" stroke="#141418" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M214 174 Q225 168 236 174" fill="none" stroke="#141418" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="176" cy="188" r="6.5" fill="#141418"/>
+  <circle cx="224" cy="188" r="6.5" fill="#141418"/>
+  <circle cx="178.5" cy="185.5" r="2" fill="#FFFFFF"/>
+  <circle cx="226.5" cy="185.5" r="2" fill="#FFFFFF"/>
+
+  
+
+  <!-- Nose -->
+  <path d="M200 193 L197 204 Q200 207 204 205" fill="none" stroke="#141418" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Mouth -->
+  <path d="M178 214 Q200 236 222 214 Z" fill="#FFFFFF" stroke="#141418" stroke-width="4.5" stroke-linejoin="round"/>
+</svg>
